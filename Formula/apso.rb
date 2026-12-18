@@ -1,23 +1,23 @@
 class Apso < Formula
   desc "CLI for the Apso backend-as-a-service platform"
   homepage "https://apso.ai"
-  version "0.60.0"
+  version "0.61.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/apsoai/cli/releases/download/v#{version}/apso-v#{version}-darwin-arm64.tar.gz"
-      sha256 "9b34201968fdb8b1821af4957ab814e9ce8d4caead76c24eb1cc5078a43ad408"
+      sha256 "3b5dddd9f4cf4508a865d42a3cdd2f4a93ca6b87efaad5a30a410c9e4dd37782"
     elsif Hardware::CPU.intel?
       url "https://github.com/apsoai/cli/releases/download/v#{version}/apso-v#{version}-darwin-x64.tar.gz"
-      sha256 "70e5281124d39eadfa4e02b1d0d55c8d3849e3f554f021eab6cd548ce7936237"
+      sha256 "38bef184b3df32212065ef39ceb0aceb6b90814f04a49384d16a1eff11fa2572"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/apsoai/cli/releases/download/v#{version}/apso-v#{version}-linux-x64.tar.gz"
-      sha256 "be7cc3891c917ee0cda941fb0d7b5fb017f6a557c370024c5e8c0498ca2119fe"
+      sha256 "a6a3f4703def6cde33cbfe7d4f07b60333ca837bef0c4e87edbc8c267d9ac9f3"
     end
   end
 
